@@ -1,0 +1,27 @@
+{
+    "name": "swc-plugin-transform-webpack-context",
+    "version": "0.0.0",
+    "description": "Webpack Context SWC Plugin",
+    "author": "Netail",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/netail/swc-plugin-transform-webpack-context.git"
+    },
+    "keywords": [
+        "swc-plugin",
+        "swc",
+        "jest",
+        "webpack"
+    ],
+    "main": "swc_plugin_transform_webpack_context.wasm",
+    "files": [
+        "swc_plugin_transform_webpack_context.wasm"
+    ],
+    "scripts": {
+        "build": "cargo build-wasip1",
+        "build:release": "cargo build-wasip1 --release",
+        "prepublishOnly": "pnpm build:release && cp target/wasm32-wasip1/release/swc_plugin_transform_webpack_context.wasm ."
+    },
+    "preferUnplugged": true
+}

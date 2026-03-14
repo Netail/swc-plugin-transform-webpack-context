@@ -1,0 +1,27 @@
+[package]
+name = "swc_plugin_transform_webpack_context"
+description = "Webpack Context SWC Plugin"
+version = "0.0.0"
+edition = "2021"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/Netail/swc-plugin-transform-webpack-context"
+homepage = "https://github.com/Netail/swc-plugin-transform-webpack-context"
+keywords = ["swc-plugin", "swc", "jest", "webpack"]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+lto = true
+
+[dependencies]
+serde = "1"
+swc_core = { version = "58.0.1", features = ["ecma_plugin_transform"] }
+
+[dev-dependencies]
+swc_core = { version = "58.0.1", features = [
+    "testing_transform",
+    "ecma_parser",
+] }
+testing = { version = "20.0.0" }
